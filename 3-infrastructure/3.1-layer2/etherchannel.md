@@ -1,3 +1,21 @@
-# EtherChannel
-**Blueprint ref:** 3.1.b | **Sources:** Jeremy's IT Lab, OCG ch. 5
-*(notes to follow)*
+# Troubleshooting EtherChannels (Static & Dynamic)
+
+**Blueprint ref:** 3.1.b | **Status:** not started
+**Sources:** Jeremy's IT Lab video __ / OCG ch. __ / other: __
+
+## Summary
+*(Write the concept in your own words: 2-3 paragraphs.)*
+
+## Key commands
+```
+```
+
+## Verification & troubleshooting
+```
+```
+
+## Gotchas
+-
+
+## Flashcard facts
+- Q:  A:

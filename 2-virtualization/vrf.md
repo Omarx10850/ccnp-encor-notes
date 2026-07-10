@@ -1,3 +1,21 @@
 # VRF / VRF-lite
-**Blueprint ref:** 2.2.a | **Sources:** Jeremy's IT Lab, OCG ch. 17
-*(notes to follow)*
+
+**Blueprint ref:** 2.2.a | **Status:** not started
+**Sources:** Jeremy's IT Lab video __ / OCG ch. __ / other: __
+
+## Summary
+*(Write the concept in your own words: 2-3 paragraphs.)*
+
+## Key commands
+```
+```
+
+## Verification & troubleshooting
+```
+```
+
+## Gotchas
+-
+
+## Flashcard facts
+- Q:  A:

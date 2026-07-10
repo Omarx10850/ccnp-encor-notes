@@ -1,3 +1,21 @@
-# STP, RSTP and MST
-**Blueprint ref:** 3.1.c | **Sources:** Jeremy's IT Lab (STP series), OCG ch. 2-4
-*(notes to follow)*
+# RSTP and MST: Configure and Verify
+
+**Blueprint ref:** 3.1.c | **Status:** not started
+**Sources:** Jeremy's IT Lab video __ / OCG ch. __ / other: __
+
+## Summary
+*(Write the concept in your own words: 2-3 paragraphs.)*
+
+## Key commands
+```
+```
+
+## Verification & troubleshooting
+```
+```
+
+## Gotchas
+-
+
+## Flashcard facts
+- Q:  A:
