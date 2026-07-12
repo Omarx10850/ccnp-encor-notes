@@ -1,10 +1,10 @@
 # CCNP ENCOR 350-401 Study Notes (Official v1.2 Blueprint)
 
 Study notes and labs for the Cisco ENCOR 350-401 exam, one note page per official
-v1.2 blueprint item (live 19 March 2026). Wireless is excluded (removed in v1.2).
+v1.2 blueprint item. Wireless is excluded (removed in v1.2).
 
 **Exam:** 120 minutes | Core exam for CCNP Enterprise + written qualifier for CCIE Enterprise
-**Verb depth:** *describe/explain/interpret* = concepts | *configure & verify* = lab it | *troubleshoot* = fix a broken one
+
 **Note:** the OCG 2nd Edition prints v1.1 numbering internally (e.g. security design shows as 5.5 there; it is 5.4 in v1.2).
 
 Full source mapping: [STUDY-MAP.md](STUDY-MAP.md)
