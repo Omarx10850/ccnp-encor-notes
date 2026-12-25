@@ -9,6 +9,15 @@ v1.2 blueprint item. Wireless is excluded (removed in v1.2).
 
 Full source mapping: [STUDY-MAP.md](STUDY-MAP.md)
 
+## Status
+
+🚧 **Work in progress.** I'm studying for ENCOR (exam booked for **11 Feb 2027**) and filling in each note page as I cover the topic.
+Pages still marked *Not started* are the template only. Ticked items below have finished notes and, where the blueprint says
+"configure", "verify" or "troubleshoot", a matching lab in [Labs/](Labs/README.md).
+
+**How each topic is written up:** a summary in my own words, key IOS commands, verification and troubleshooting output,
+gotchas, and flashcard facts (see [the note template](Resources/NOTE-TEMPLATE.md)).
+
 ---
 
 ## 1.0 Architecture — 15%
